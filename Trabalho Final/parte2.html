@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Um Bom Sistema Operacional</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    
+    <header>
+        <nav class="nav" aria-label="Navegação Principal">
+            <div class="brand">Operacionais Sistemicos</div>
+            <div class="spacer"></div>
+            <ul class="navlist" role="menubar">
+              <li role="none"><a role="menuitem" href="index.html">Sistemas Operacionais</a></li>
+              <li role="none"><a role="menuitem" href="parte1.html">Tipos de Sistemas Operacionais</a></li>
+              <li role="none"><a role="menuitem" href="parte2.html">Como Escolher um bom SO</a></li>
+            </ul>
+      </header>
+
+    <main>
+        
+        <Section>
+
+            <h1>Como escolher um bom sistema Operacional</h1>
+                
+        <p>Para escolher você um bom sistema operacional, é crucial considerar suas necessidades, orçamento e nível de conhecimento técnico. Avalie a compatibilidade de softwares, a facilidade de uso, a segurança e o suporte oferecido. Além disso, verifique os requisitos de hardware do sistema e se ele atende às suas expectativas de desempenho. Fatores a serem considerados: Compatibilidade de Software: Verifique se os programas e aplicativos que você utiliza no dia a dia são compatíveis com o sistema operacional escolhido.</p> 
+
+
+            
+            <ul><li><strong>Facilidade de Uso:</Strong> Considere a interface do usuário e a curva de aprendizado. Sistemas como o Windows e macOS são geralmente mais amigáveis para usuários iniciantes, enquanto o Linux pode exigir um conhecimento técnico maior.</li></ul>
+
+            <ul><li><strong>Segurança:</Strong> Avalie os recursos de segurança integrados do sistema e a frequência de atualizações para proteger seus dados contra ameaças.</li></ul>
+
+            <ul><li><strong>Requisitos de Hardware:</Strong> Certifique-se de que seu computador atenda aos requisitos mínimos de hardware do sistema operacional para garantir um bom desempenho.</li></ul>
+
+            <ul><li><strong>Custo:</Strong> Considere o custo da licença do sistema operacional (se for pago) e a compatibilidade com seus dispositivos.</li></ul>
+
+            <ul><li><strong>Suporte:</Strong> Verifique a disponibilidade de suporte técnico e a força da comunidade online para obter ajuda em caso de problemas.</li></ul>
+        </Section>
+
+        <br>
+
+        <section>
+        <h2>Opções populares:</h2>
+
+            <ul><li><Strong>Windows:</Strong> Conhecido pela sua ampla compatibilidade com softwares e jogos, além de uma interface intuitiva.</li></ul>
+
+            <ul><li></Strong>macOS:</Strong> Ideal para quem busca um sistema estável e com bom desempenho em tarefas criativas, como design e edição de vídeo.</li></ul>
+
+            <ul><li><Strong>Linux:</Strong> Uma ótima opção para quem busca personalização, controle e segurança, especialmente para desenvolvedores e usuários avançados.</li></ul>
+            
+            <ul><li><Strong>Android:</Strong> Sistema operacional móvel de código aberto, presente em uma ampla variedade de marcas e modelos, valorizado pela personalização, variedade de aplicativos e integração com serviços do Googl</li></ul>
+        </section>
+        
+        <br>
+        
+        <section>
+        <h2>Outras considerações:</h2>
+
+            <ul><li><Strong>Setor de Atuação:</Strong> Se sua empresa trabalha com design gráfico ou produção de vídeos, o macOS pode ser uma boa escolha.</li></ul>
+            
+            <ul><li><Strong>Nível de Conhecimento:</Strong> Usuários iniciantes podem preferir sistemas mais intuitivos como Windows ou macOS, enquanto usuários experientes podem optar pelo Linux. Ao analisar cuidadosamente esses fatores e considerar suas próprias necessidades e preferências, você poderá escolher o sistema operacional que melhor se adapta ao seu perfil e que atinja seu objetivo, para que tenha o melhor resultado.</li></ul>
+        </section>
+
+        <div class="quiz-container">
+            <h1>Qual Sistema Operacional Combina com Você?</h1>
+    
+            <!-- Etapa 1 -->
+            <div class="quiz-step" id="step-1">
+                <h2>1. Você prefere interface mais simples ou personalizável?</h2>
+                <label><input type="radio" name="pergunta1" value="windows" /> Simples e familiar </label><br />
+                <label><input type="radio" name="pergunta1" value="linux" /> Muito personalizável </label><br />
+                <label><input type="radio" name="pergunta1" value="macos" /> Minimalista e elegante </label><br />
+                <button class="next-btn" data-next="2">Próxima</button>
+            </div>
+    
+            <!-- Etapa 2 -->
+            <div class="quiz-step" id="step-2" style="display: none;">
+                <h2>2. Qual é o seu foco principal no computador?</h2>
+                <label><input type="radio" name="pergunta2" value="windows" /> Jogos e produtividade </label><br />
+                <label><input type="radio" name="pergunta2" value="linux" /> Programação e segurança </label><br />
+                <label><input type="radio" name="pergunta2" value="macos" /> Design e edição </label><br />
+                <button class="next-btn" data-next="3">Próxima</button>
+            </div>
+    
+            <!-- Etapa 3 -->
+            <div class="quiz-step" id="step-3" style="display: none;">
+                <h2>3. Você prefere software pago ou gratuito?</h2>
+                <label><input type="radio" name="pergunta3" value="windows" /> Pago, se valer a pena </label><br />
+                <label><input type="radio" name="pergunta3" value="linux" /> Gratuito e open-source </label><br />
+                <label><input type="radio" name="pergunta3" value="macos" /> Pago, mas de alta qualidade </label><br />
+                <button id="final-btn">Ver Resultado</button>
+            </div>
+    
+            <!-- Resultado -->
+            <div id="resultado" style="display: none;">
+                <h2>Seu sistema operacional ideal é:</h2>
+                <p id="resultado-texto"></p>
+                <button onclick="location.reload()">Refazer Quiz</button>
+            </div>
+        </div>
+    
+        <script src="script.js"></script>
+    </main>
+
+    <br>
+
+    <footer>
+        Copyright® Operacionais Sistemicos LTDA - Todos Direito Reservados
+    </footer>
+
+</body>
+</html>

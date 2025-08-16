@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Tooltip com Cursor</title>
+<style>
+
+
+  body {
+    font-family: Arial, sans-serif;
+    padding: 50px;
+  }
+
+  /* Imagem */
+  .image-container {
+    display: inline-block;
+    position: relative;
+  }
+
+  /* Tooltip */
+  .tooltip {
+    position: fixed; /* segue o cursor */
+    background: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    pointer-events: none; /* não bloqueia clique */
+    white-space: nowrap;
+    opacity: 0;
+    transition: opacity 0.15s ease;
+    z-index: 1000;
+  }
+
+
+.card{
+  display:block; overflow:hidden; border-radius:16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.08);
+}
+.card img{
+  width:100%; height: 400px; object-fit:cover; transition:transform .35s;
+}
+.card:hover img, .card:focus-visible img{ transform: scale(1.1); }
+</style>
+</head>
+<body>
+
+<div class="image-container" class="zoom">
+  <a class="card" href="#">
+  <img src="Principais SO.jpg" alt="Exemplo" id="minhaImagem">
+  </a>
+</div>
+
+<div class="tooltip" id="tooltip">Informações sobre a imagem</div>
+
+<script>
+  const img = document.getElementById("minhaImagem");
+  const tooltip = document.getElementById("tooltip");
+
+  // Mostrar tooltip
+  img.addEventListener("mouseenter", () => {
+    tooltip.style.opacity = 1;
+  });
+
+  // Seguir o cursor
+  img.addEventListener("mousemove", (e) => {
+    tooltip.style.left = e.pageX + 15 + "px"; // desloca um pouco para o lado
+    tooltip.style.top = e.pageY + 15 + "px";
+  });
+
+  // Esconder tooltip
+  img.addEventListener("mouseleave", () => {
+    tooltip.style.opacity = 0;
+  });
+</script>
+
+</body>
+</html>

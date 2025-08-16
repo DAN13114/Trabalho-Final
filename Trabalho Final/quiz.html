@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quiz: Qual Sistema Operacional Combina com Você?</title>
+    <link rel="stylesheet" href="quiz.css" />
+</head>
+<body>
+    <div class="quiz-container">
+        <h1>Qual Sistema Operacional Combina com Você?</h1>
+
+        <!-- Etapa 1 -->
+        <div class="quiz-step" id="step-1">
+            <h2>1. Você prefere interface mais simples ou personalizável?</h2>
+            <label><input type="radio" name="pergunta1" value="windows" /> Simples e familiar </label><br />
+            <label><input type="radio" name="pergunta1" value="linux" /> Muito personalizável </label><br />
+            <label><input type="radio" name="pergunta1" value="macos" /> Minimalista e elegante </label><br />
+            <button class="next-btn" data-next="2">Próxima</button>
+        </div>
+
+        <!-- Etapa 2 -->
+        <div class="quiz-step" id="step-2" style="display: none;">
+            <h2>2. Qual é o seu foco principal no computador?</h2>
+            <label><input type="radio" name="pergunta2" value="windows" /> Jogos e produtividade </label><br />
+            <label><input type="radio" name="pergunta2" value="linux" /> Programação e segurança </label><br />
+            <label><input type="radio" name="pergunta2" value="macos" /> Design e edição </label><br />
+            <button class="next-btn" data-next="3">Próxima</button>
+        </div>
+
+        <!-- Etapa 3 -->
+        <div class="quiz-step" id="step-3" style="display: none;">
+            <h2>3. Você prefere software pago ou gratuito?</h2>
+            <label><input type="radio" name="pergunta3" value="windows" /> Pago, se valer a pena </label><br />
+            <label><input type="radio" name="pergunta3" value="linux" /> Gratuito e open-source </label><br />
+            <label><input type="radio" name="pergunta3" value="macos" /> Pago, mas de alta qualidade </label><br />
+            <button id="final-btn">Ver Resultado</button>
+        </div>
+
+        <!-- Resultado -->
+        <div id="resultado" style="display: none;">
+            <h2>Seu sistema operacional ideal é:</h2>
+            <p id="resultado-texto"></p>
+            <button onclick="location.reload()">Refazer Quiz</button>
+        </div>
+    </div>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
